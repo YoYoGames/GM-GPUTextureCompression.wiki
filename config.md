@@ -6,7 +6,7 @@ This feature relies on third party conversion tools that the sample needs to run
 * For bcN textures it uses the `bc7enc` and `bc7enc.exe` from [bc7enc](https://github.com/richgel999/bc7enc)
 
 > [!IMPORTANT]
-> Please ensure that your project complies with the licensing agreements of the encoders provided. These encoders operate under different licenses, all of which are included within the `<demo>/extensions/ext_texture_encode/` folder. It is essential to review and adhere to these licenses when incorporating the encoders into your project.
+> Please ensure that your project complies with the licensing agreements of the encoders provided. These encoders operate under different licenses, all of which are included within the `<demo>/extensions/TextureEncode/` folder. It is essential to review and adhere to these licenses when incorporating the encoders into your project.
 
 > [!NOTE]
 > If you prefer you can swap out to use whichever encoder you prefer but you will need to modify the `ConvTextures.bat`| `ConvTextures.sh` and texture group settings in order to be able to use a different encoder. Console platforms will use encoders from within the relevant SDK directories.
