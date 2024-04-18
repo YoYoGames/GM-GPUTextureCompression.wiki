@@ -17,7 +17,9 @@ Block compressed textures must be generated offline (i.e. by GameMaker's asset c
 
 ## Guides
 
-This section doesn't have a description, yet.
+This section will get you started on using the GPU Texture Compression feature on your project.
+
+* [Configuration](config)
 
 <br>
 
