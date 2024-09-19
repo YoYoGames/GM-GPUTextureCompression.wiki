@@ -79,4 +79,4 @@ Set the texture group that you want to use to Texture Group Format `"Custom"` an
 
         * **Available Options:** numeric values from `0.0` to `1.0`
 
-> [!IMPORTANT] "Separate Texture Page" can be enabled on sprites that are assigned to a texture group that is using GPU texture compression, however you should ensure that the dimensions of the sprite are divisible by the block dimensions of the compression format that is being used. For BCN/GNF the block size is fixed to 4x4, for ASTC the block size is specified by the custom options in the texture group.
+> [!IMPORTANT] (Only applies to GameMaker 2024.8 and OLDER) "Separate Texture Page" can be enabled on sprites that are assigned to a texture group that is using GPU texture compression, however you should ensure that the dimensions of the sprite are divisible by the block dimensions of the compression format that is being used. For BCN/GNF the block size is fixed to 4x4, for ASTC the block size is specified by the custom options in the texture group.
